@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.2.2] - 2026-12-08
+
+### Changed
+- Refreshed dependencies to their latest stable releases: the Windows App SDK
+  (2.7.0), the Windows Community Toolkit settings controls (8.3), Velopack,
+  Porta.Pty (2.2.4, a new major version of the terminal back end), Markdig,
+  SQLite, the dependency injection container, the Windows SDK build tools and
+  the test tooling.
+- The app now builds against the Windows 10.0.26100 SDK, which the toolkit's
+  settings controls require. The minimum supported Windows version is
+  unchanged.
+
 ## [1.2.1] - 2026-11-18
 
 ### Fixed
